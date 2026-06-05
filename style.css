@@ -1,0 +1,109 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui;
+}
+
+body {
+    min-height: 100vh;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    background-color: blueviolet;
+    height: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+header h1 {
+    color: white;
+    background-color: purple;
+    width: 100%;
+    text-align: center;
+    padding: 10px;
+}
+
+main {
+    flex: 1;
+    padding: 100px 20px;
+}
+
+.sobre {
+    text-align: center;
+}
+
+.sobre h2 {
+    color: blueviolet;
+    margin-bottom: 15px;
+}
+
+.sobre hr,
+.equipe hr {
+    width: 250px;
+    height: 2px;
+    background-color: blueviolet;
+    border: none;
+    margin: 0 auto 30px;
+}
+
+.sobre p {
+    max-width: 900px;
+    margin: auto;
+    font-size: 1.2rem;
+    line-height: 1.8;
+}
+
+.equipe {
+    margin-top: 100px;
+    text-align: center;
+}
+
+.equipe h2 {
+    color: blueviolet;
+    margin-bottom: 15px;
+}
+
+.membros {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 50px;
+}
+
+.membro {
+    text-align: center;
+}
+
+.foto {
+    width: 200px;
+    height: 200px;
+    background-color: blueviolet;
+    border-radius: 50%;
+    margin-bottom: 20px;
+}
+
+.membro h3 {
+    color: blueviolet;
+    margin-bottom: 10px;
+}
+
+.membro p {
+    color: #555;
+    font-size: 1rem;
+}
+
+footer {
+    background-color: purple;
+    margin-top: 100px;
+    padding: 15px;
+    text-align: center;
+}
+
+footer p {
+    color: white;
+}
